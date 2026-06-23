@@ -12,7 +12,7 @@ def main():
     sizes = {
         "small.txt": 10000,
         "medium.txt": 20000,
-        "large.txt": 30000,
+        "large.txt": 60000,
     }
     
     for filename, n in sizes.items():
